@@ -21,6 +21,6 @@ I like building software that feels fast, handles real-world edge cases graceful
 - Shipping polished UX without over-engineering the simple stuff
 
 #### 📫 Let's Connect
-- 🌐 **Website:** [natieklopper.com](https://carrot-core.com)
+- 🌐 **Website:** [carrot-core.com](https://carrot-core.com)
 - 💼 **LinkedIn:** [in/jonathanklopper](https://linkedin.com/in/jonathanklopper)
 - ✉️ **Email:** carrot.core.creations@gmail.com
