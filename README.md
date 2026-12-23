@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Natie (Jonathan) 👋
 
-<!--
-**jonathanklopper/jonathanklopper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile software engineer with 20+ years of experience working across Apple and Android platforms since their early days. Currently based in Phnom Penh, Cambodia, building solo indie apps, games, and self-hosted tools.
 
-Here are some ideas to get you started:
+#### 🛠️ What I Build
+- **BrainIQue**: A 10-game Swift/SwiftUI puzzle suite (including *Woahdle*)
+- **Toti Surfer**, **aMazething**, & **Cold Feed**: Indie mobile apps and games
+- **Homelab & Tooling**: Self-hosted Linux media/backup servers (Jellyfin, Nextcloud, servarr stack) and local AI workflows (ComfyUI, LM Studio)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🧰 Core Stack
+- **Mobile**: Swift, SwiftUI, Xcode, Kotlin, Android
+- **Environment**: Apple Silicon (M4 Max), Neovim, Linux (Pop_OS!)
+- **Creative & Audio**: FL Studio, Native Instruments
+
+#### 📫 Reach Out
+- **Website**: [natieklopper.com](https://carrot-core.com)
+- **LinkedIn**: [in/jonathanklopper](https://linkedin.com/in/jonathanklopper)
+- **Email**: carrot.core.creations@gmail.com
