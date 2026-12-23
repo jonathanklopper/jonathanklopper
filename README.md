@@ -1,18 +1,7 @@
-### Hi, I'm Natie (Jonathan) 👋
+### Jonathan Klopper
 
-Mobile software engineer with 20+ years of experience working across Apple and Android platforms since their early days. Currently based in Phnom Penh, Cambodia, building solo indie apps, games, and self-hosted tools.
+Mobile and full-stack engineer with background spanning J2ME, Symbian, BlackBerry, Android, iOS, and Java services[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span).
 
-#### 🛠️ What I Build
-- **BrainIQue**: A 10-game Swift/SwiftUI puzzle suite (including *Woahdle*)
-- **Toti Surfer**, **aMazething**, & **Cold Feed**: Indie mobile apps and games
-- **Homelab & Tooling**: Self-hosted Linux media/backup servers (Jellyfin, Nextcloud, servarr stack) and local AI workflows (ComfyUI, LM Studio)
-
-#### 🧰 Core Stack
-- **Mobile**: Swift, SwiftUI, Xcode, Kotlin, Android
-- **Environment**: Apple Silicon (M4 Max), Neovim, Linux (Pop_OS!)
-- **Creative & Audio**: FL Studio, Native Instruments
-
-#### 📫 Reach Out
-- **Website**: [natieklopper.com](https://carrot-core.com)
-- **LinkedIn**: [in/jonathanklopper](https://linkedin.com/in/jonathanklopper)
-- **Email**: carrot.core.creations@gmail.com
+- **Core Stack:** Kotlin, Jetpack Compose, Coroutines, RxJava, Swift, Java, Spring Boot[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span).
+- **Domain Experience:** FinTech, retail payments, transport/government systems, and evaluation tooling[span_15](start_span)[span_15](end_span)[span_16](start_span)[span_16](end_span).
+- **Links:** [natieklopper.com](https://carrot-core.com) · [LinkedIn](https://linkedin.com/in/jonathanklopper)[span_17](start_span)[span_17](end_span)
