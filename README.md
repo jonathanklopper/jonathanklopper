@@ -1,6 +1,6 @@
 ### Hey, I'm Jonathan 👋
 
-Senior Mobile & Full-Stack Engineer who has been shipping code since the J2ME, Symbian, and BlackBerry days, and still enjoys every bit of it on modern Android and iOS 🚀
+Senior Mobile Engineer who has been shipping code since the J2ME, Symbian, and BlackBerry days, and still enjoys every bit of it on modern Android and iOS 🚀
 
 I like building software that feels fast, handles real-world edge cases gracefully, and doesn't break the moment someone loses signal or taps twice too fast.
 
